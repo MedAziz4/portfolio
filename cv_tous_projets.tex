@@ -1,0 +1,194 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[a4paper,margin=0.7in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.25em}
+\setlist[itemize]{leftmargin=1.3em, itemsep=0.2em, topsep=0.2em}
+
+\definecolor{accent}{HTML}{0F4C5C}
+\definecolor{textgray}{HTML}{333333}
+
+\titleformat{\section}{\Large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{0.75em}{0.3em}
+
+\newcommand{\entry}[3]{%
+  \textbf{#1}\hfill #2\\
+  #3\par
+}
+
+\newcommand{\projectentry}[5]{%
+  \textbf{#1}\hfill #2\\
+  #3
+  \begin{itemize}
+    \item #4
+  \end{itemize}
+  \textit{Technologies : #5}\par\vspace{0.45em}
+}
+
+\begin{document}
+\color{textgray}
+
+\begin{center}
+  {\LARGE \textbf{Mohamed Aziz ESSID}}\\[0.3em]
+  \textbf{Élève ingénieur en génie informatique}\\[0.3em]
+  Sfax, Tunisie \textbar{} +216 25 65 99 65 \textbar{} \href{mailto:azizessid60@gmail.com}{azizessid60@gmail.com}\\
+  \href{https://www.linkedin.com/in/azizessid}{linkedin.com/in/azizessid}
+\end{center}
+
+\section*{Profil}
+Élève ingénieur en informatique en deuxième année du cycle d'ingénieur, spécialité génie logiciel et informatique décisionnelle. Curieux, adaptable et motivé, je m'intéresse particulièrement au développement full stack, aux applications mobiles, à l'analyse de données et à la conception de solutions logicielles utiles, robustes et à forte valeur ajoutée.
+
+\section*{Formation}
+\entry{Cycle d'ingénieur en génie informatique}{2024 -- Présent}{International Institute of Technology, Sfax}
+
+\vspace{0.3em}
+\entry{Cycle préparatoire MP}{2024}{International Institute of Technology, Sfax}
+
+\vspace{0.3em}
+\entry{Baccalauréat sciences mathématiques}{2022}{Lycée Bir Ali 2, Sfax}
+
+\section*{Expérience}
+\entry{Stagiaire Développement Web -- MigaChipSolution}{Août 2025}{}
+\begin{itemize}
+  \item Conception d'une application web avec Angular en front-end et .NET en back-end.
+  \item Mise en place de la persistance via SQL Server et ADO.NET.
+  \item Implémentation de l'authentification, de la gestion des utilisateurs et d'optimisations de performance.
+  \item Suivi des règlements et participation au rapprochement des transactions bancaires.
+\end{itemize}
+
+\section*{Projets académiques et personnels}
+
+\textbf{Projets full stack, data et IA}
+
+\projectentry
+  {Projet PFA -- Application web full stack Spring Boot / Angular}
+  {2026}
+  {Conception et développement d'une application web basée sur une architecture client--serveur.}
+  {Développement d'un front-end Angular dynamique, d'un back-end Spring Boot avec API REST et mise en place de la logique métier ainsi que de la persistance des données.}
+  {Spring Boot, Angular, Java, REST API, MySQL, Git}
+
+\projectentry
+  {Projet BI -- Analyse décisionnelle et tableaux de bord}
+  {2026}
+  {Conception d'une solution décisionnelle pour l'exploitation de données et l'aide à la décision.}
+  {Préparation, transformation et structuration des données, création d'indicateurs clés et de tableaux de bord interactifs pour le suivi de performance.}
+  {SQL, ETL, modélisation dimensionnelle, visualisation BI}
+
+\projectentry
+  {VisionAI -- Application mobile intelligente}
+  {2026}
+  {Développement d'une application mobile intégrant des fonctionnalités d'intelligence artificielle orientées analyse d'images.}
+  {Conception de l'interface mobile, intégration du traitement intelligent et affichage clair des résultats en temps réel.}
+  {Mobile, IA, Computer Vision, API}
+
+\projectentry
+  {Plateforme de vente aux enchères}
+  {2026}
+  {Réalisation d'une application web de vente aux enchères pour la gestion des comptes, produits et offres.}
+  {Développement d'une interface React, d'un back-end Node.js et de composants Python pour des traitements métier ou analytiques complémentaires.}
+  {React, Node.js, Python, JavaScript}
+
+\projectentry
+  {Event Planner -- Plateforme SaaS de gestion événementielle}
+  {2026}
+  {Conception et développement d'une application SaaS pour l'organisation d'événements.}
+  {Architecture MVC avec authentification sécurisée, gestion des rôles, tests automatisés et interface moderne avec animations CSS.}
+  {Laravel, MySQL, Tailwind CSS, JavaScript, PHPUnit, Python}
+
+\projectentry
+  {MonResto -- Application full stack de gestion de restauration}
+  {2025}
+  {Développement d'une plateforme dédiée à la gestion des menus et à l'automatisation des commandes.}
+  {Conception de l'architecture générale, interface réactive en Blazor, persistance des données et sécurisation des accès.}
+  {.NET Core, Blazor, Entity Framework, SQL Server}
+
+\textbf{Autres projets}
+
+\projectentry
+  {App\_Quiz -- Application mobile de quiz interactif}
+  {2026}
+  {Application mobile multiplateforme pour la gestion et la réalisation de questionnaires interactifs en temps réel.}
+  {Gestion d'état, validation instantanée des réponses, navigation entre questions et interface Material Design moderne.}
+  {Flutter, Dart, JSON, Material Widgets, Git}
+
+\projectentry
+  {Projet de systèmes communicants Java}
+  {2025}
+  {Développement d'applications réseau en Java utilisant TCP, UDP et Multicast.}
+  {Programmation socket, communication client--serveur et travail sur plusieurs modèles d'échanges distribués.}
+  {Java, Sockets, TCP/IP, UDP, Multicast}
+
+\projectentry
+  {NoteHub -- Espace étudiant et programme gym}
+  {2025}
+  {Application mobile pour la gestion des notes, du planning et du profil utilisateur.}
+  {Suivi académique, calcul de l'IMC, gestion du profil et programme d'entraînement pensé pour un usage quotidien.}
+  {Flutter, Dart}
+
+\projectentry
+  {Gestionnaire de tâches}
+  {2025}
+  {Application console Python avec SQLite pour la gestion complète de tâches.}
+  {Ajout, consultation, mise à jour et suppression de tâches avec une architecture modulaire orientée objet.}
+  {Python, SQLite, POO}
+
+\projectentry
+  {Déploiement d'un environnement Linux léger}
+  {2025}
+  {Mise en place d'un système minimaliste basé sur Alpine Linux pour l'hébergement de services essentiels.}
+  {Installation sur machine virtuelle, gestion des paquets via apk, déploiement d'InfluxDB sous Docker et automatisation du démarrage des services.}
+  {Alpine Linux, Docker, VirtualBox, InfluxDB}
+
+\projectentry
+  {Plateforme e-commerce de vente de matériels informatiques}
+  {2025}
+  {Développement d'un site e-commerce avec gestion des produits, authentification et base de données.}
+  {Création d'une interface intuitive, tri des produits et structuration des principaux flux e-commerce.}
+  {PHP, MySQL, phpMyAdmin, HTML, CSS, JavaScript}
+
+\projectentry
+  {Portfolio web personnel}
+  {2024}
+  {Création d'un site web responsive pour présenter le parcours, les projets et les centres d'intérêt.}
+  {Navigation fluide, animations JavaScript, formulaires avec quiz et travail sur la lisibilité du contenu.}
+  {HTML, CSS, JavaScript}
+
+\projectentry
+  {Système intelligent de gestion des déchets}
+  {2024}
+  {Conception d'une poubelle connectée capable de mesurer le niveau de déchets en temps réel.}
+  {Envoi de notifications via Wi-Fi avec ESP8266, utilisation d'un capteur ultrasonique et alimentation par énergie solaire.}
+  {ESP8266, C++, Blynk, HC-SR04, énergie solaire}
+
+\section*{Compétences}
+\textbf{Langages :} Java, Python, PHP, JavaScript, C, C++, C\#, Dart
+
+\textbf{Frameworks et outils :} Angular, Spring Boot, React, Node.js, Laravel, .NET, Blazor, Flutter, Git
+
+\textbf{Web et bases de données :} HTML, CSS, MySQL, SQL Server, phpMyAdmin, REST API, conception et gestion des données
+
+\textbf{Systèmes et réseaux :} Windows, Linux (Alpine, CentOS, Ubuntu), LAN, TCP/IP, VirtualBox
+
+\textbf{Data et IA :} Business Intelligence, modélisation de données, ETL, Machine Learning, Deep Learning
+
+\section*{Certifications et langues}
+\textbf{Certifications :} Cisco CCNA1, AWS Academy -- Cloud Foundations
+
+\textbf{Langues :} Arabe, Français, Anglais, Allemand
+
+\section*{Qualités personnelles et centres d'intérêt}
+\textbf{Qualités :} Travail en équipe, adaptabilité, curiosité technologique, persévérance face aux défis techniques
+
+\textbf{Centres d'intérêt :} Musculation, shopping, lecture
+
+\end{document}

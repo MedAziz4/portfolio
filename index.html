@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Portfolio de projets de Mohamed Aziz Essid, eleve ingenieur en genie informatique, oriente full stack, mobile, data et IA."
+  >
+  <title>Mohamed Aziz Essid | Portfolio Projets</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <div class="page-shell">
+    <header class="site-header" id="top">
+      <a class="brand" href="#accueil" aria-label="Retour en haut de page">
+        <span class="brand-copy">
+          <strong>Mohamed Aziz ESSID</strong>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >
+          Menu
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#selection">Selection</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="language-switch" aria-label="Selecteur de langue">
+          <a class="lang-link is-current" href="index.html" lang="fr" hreflang="fr" aria-current="page">FR</a>
+          <a class="lang-link" href="index-en.html" lang="en" hreflang="en">EN</a>
+        </div>
+        <a class="button button-ghost" href="assets/cv_all_project_fr.pdf" target="_blank" rel="noreferrer">
+          Voir CV PDF
+        </a>
+        <button
+          class="button button-secondary theme-toggle js-only"
+          id="theme-toggle"
+          type="button"
+          aria-pressed="false"
+        >
+          Mode sombre
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero panel reveal" id="accueil" data-observe>
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio projets - Full stack - Mobile - Data et IA - Sfax</p>
+          <h1>Mohamed Aziz ESSID</h1>
+          <p class="hero-title">Eleve ingenieur en genie informatique centre sur les projets qui prouvent ma progression</p>
+          <p class="lede">
+            Cette version du portfolio suit mon CV "all projects" et montre un
+            profil plus large: applications web full stack, solutions
+            decisionnelles, applications mobiles, projets IA et systemes. Mon but
+            est de presenter ce que je construis, ce que j'apprends et la maniere
+            dont j'organise des solutions utiles et evolutives.
+          </p>
+
+          <div class="hero-metrics" aria-label="Chiffres cles du portfolio">
+            <article class="metric-card">
+              <p class="metric-value">14</p>
+              <p class="metric-label">projets presentes</p>
+            </article>
+            <article class="metric-card">
+              <p class="metric-value">5</p>
+              <p class="metric-label">domaines couverts</p>
+            </article>
+            <article class="metric-card">
+              <p class="metric-value">2</p>
+              <p class="metric-label">certifications affichees</p>
+            </article>
+            <article class="metric-card">
+              <p class="metric-value">2024-2026</p>
+              <p class="metric-label">periode des realisations</p>
+            </article>
+          </div>
+
+          <ul class="quick-points" aria-label="Points forts du portfolio">
+            <li>Projets full stack, BI, data, IA, mobile, systemes et IoT.</li>
+            <li>Stacks variees: Spring Boot, Angular, React, Node.js, Laravel, Flutter, .NET.</li>
+            <li>Approche orientee architecture, logique metier, persistance et experience utilisateur.</li>
+          </ul>
+
+
+          <dl class="contact-strip">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:azizessid60@gmail.com">azizessid60@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+21625659965">+216 25 65 99 65</a></dd>
+            </div>
+            <div>
+              <dt>LinkedIn</dt>
+              <dd>
+                <a href="https://www.linkedin.com/in/azizessid" target="_blank" rel="noreferrer">
+                  linkedin.com/in/azizessid
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>Base</dt>
+              <dd>Sfax, Tunisie</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="portrait-frame">
+            <img
+              src="assets/profile.jpeg"
+              alt="Portrait de Mohamed Aziz Essid utilise comme photo de profil du portfolio."
+            >
+          </figure>
+
+          <aside class="spotlight-card" aria-label="Positionnement du portfolio">
+            <p class="spotlight-label">Focus actuel</p>
+            <p class="spotlight-value">
+              Full stack, applications mobiles, analyse de donnees et solutions
+              intelligentes avec une logique de produit concret.
+            </p>
+            <p class="spotlight-note">
+              Le fil conducteur reste le meme: concevoir, structurer et livrer des
+              projets qui montrent une progression technique claire.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="content-section panel reveal" id="selection" data-observe data-collapsible-section>
+        <div class="section-top">
+          <div>
+            <p class="section-label">Selection</p>
+            <h2>Trois projets qui definissent le mieux cette nouvelle version du CV</h2>
+          </div>
+          <button class="section-toggle js-only" type="button" aria-expanded="true" aria-controls="selection-content" data-section-toggle>
+            Reduire
+          </button>
+        </div>
+
+        <div class="section-body" id="selection-content">
+          <p class="section-intro">
+            Cette selection met en avant la nouvelle orientation du CV: plus de
+            full stack, plus de data, plus d'IA et des projets qui montrent une
+            progression technique plus large.
+          </p>
+
+          <div class="featured-grid">
+            <article class="featured-card">
+              <div class="featured-top">
+                <p class="project-year">2026</p>
+                <p class="featured-kind">Full stack</p>
+              </div>
+              <h3>Projet PFA - Application web Spring Boot / Angular</h3>
+              <p>
+                Un projet de fin d'annee qui met en avant une architecture
+                client-serveur complete avec front-end dynamique, API REST et
+                persistance des donnees.
+              </p>
+              <ul class="detail-list">
+                <li>Front-end Angular dynamique et structure d'application moderne.</li>
+                <li>Back-end Spring Boot avec logique metier et API REST.</li>
+                <li>Mise en place de la persistance et d'une vision produit de bout en bout.</li>
+              </ul>
+              <p class="tag-row">
+                <span>Spring Boot</span>
+                <span>Angular</span>
+                <span>Java</span>
+                <span>REST API</span>
+                <span>MySQL</span>
+              </p>
+            </article>
+
+            <article class="featured-card">
+              <div class="featured-top">
+                <p class="project-year">2026</p>
+                <p class="featured-kind">Data et IA</p>
+              </div>
+              <h3>Projet BI - Analyse decisionnelle et tableaux de bord</h3>
+              <p>
+                Une solution centree sur l'exploitation de donnees, les indicateurs
+                cles et la visualisation de performance pour l'aide a la decision.
+              </p>
+              <ul class="detail-list">
+                <li>Preparation, transformation et structuration des donnees.</li>
+                <li>Modelisation orientee suivi de performance et tableaux de bord.</li>
+                <li>Travail sur la logique decisionnelle et la lisibilite des indicateurs.</li>
+              </ul>
+              <p class="tag-row">
+                <span>SQL</span>
+                <span>ETL</span>
+                <span>Modelisation dimensionnelle</span>
+                <span>BI</span>
+              </p>
+            </article>
+
+            <article class="featured-card">
+              <div class="featured-top">
+                <p class="project-year">2026</p>
+                <p class="featured-kind">Mobile IA</p>
+              </div>
+              <h3>VisionAI - Application mobile intelligente</h3>
+              <p>
+                Un projet mobile qui introduit une dimension IA orientee analyse
+                d'images et restitution claire des resultats en temps reel.
+              </p>
+              <ul class="detail-list">
+                <li>Conception d'interface mobile avec experience utilisateur lisible.</li>
+                <li>Integration d'un traitement intelligent autour de l'image.</li>
+                <li>Affichage comprensible de resultats issus de l'analyse.</li>
+              </ul>
+              <p class="tag-row">
+                <span>Mobile</span>
+                <span>IA</span>
+                <span>Computer Vision</span>
+                <span>API</span>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section panel reveal" id="projets" data-observe data-collapsible-section>
+        <div class="section-top">
+          <div>
+            <p class="section-label">Catalogue</p>
+            <h2>Une vue complete de mes projets académiques et personnels</h2>
+          </div>
+          <button class="section-toggle js-only" type="button" aria-expanded="true" aria-controls="projets-content" data-section-toggle>
+            Reduire
+          </button>
+        </div>
+
+        <div class="section-body" id="projets-content">
+          <p class="section-intro">
+            Cette section reprend la logique du nouveau CV: d'abord les projets
+            full stack, data et IA, puis les autres realisations qui completent le
+            profil avec du mobile, des systemes et de l'IoT.
+          </p>
+
+          <div class="project-toolbar" role="toolbar" aria-label="Filtrer les projets">
+            <button class="filter-chip js-only" type="button" data-filter="all" aria-pressed="true">Tous</button>
+            <button class="filter-chip js-only" type="button" data-filter="web" aria-pressed="false">Web</button>
+            <button class="filter-chip js-only" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
+            <button class="filter-chip js-only" type="button" data-filter="data-ai" aria-pressed="false">Data et IA</button>
+            <button class="filter-chip js-only" type="button" data-filter="systems" aria-pressed="false">Systemes</button>
+            <button class="filter-chip js-only" type="button" data-filter="iot" aria-pressed="false">IoT</button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card" data-categories="web">
+              <div class="project-head">
+                <p class="project-year">2026</p>
+                <h3>Projet PFA - Application web Spring Boot / Angular</h3>
+              </div>
+              <p>Conception et developpement d'une application web basee sur une architecture client-serveur.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Front-end Angular dynamique pour une experience web moderne.</li>
+                  <li>Back-end Spring Boot avec API REST et logique metier.</li>
+                  <li>Mise en place de la persistance des donnees et integration globale du produit.</li>
+                </ul>
+                <p class="tag-row"><span>Spring Boot</span><span>Angular</span><span>Java</span><span>REST API</span><span>MySQL</span><span>Git</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="data-ai">
+              <div class="project-head">
+                <p class="project-year">2026</p>
+                <h3>Projet BI - Analyse decisionnelle et tableaux de bord</h3>
+              </div>
+              <p>Conception d'une solution decisionnelle pour l'exploitation de donnees et l'aide a la decision.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Preparation, transformation et structuration des donnees.</li>
+                  <li>Creation d'indicateurs cles et de tableaux de bord interactifs.</li>
+                  <li>Travail sur la modélisation et la lisibilite des performances.</li>
+                </ul>
+                <p class="tag-row"><span>SQL</span><span>ETL</span><span>Modelisation dimensionnelle</span><span>Visualisation BI</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="mobile data-ai">
+              <div class="project-head">
+                <p class="project-year">2026</p>
+                <h3>VisionAI - Application mobile intelligente</h3>
+              </div>
+              <p>Developpement d'une application mobile integrant des fonctionnalites d'intelligence artificielle orientees analyse d'images.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Conception de l'interface mobile et du parcours utilisateur.</li>
+                  <li>Integration du traitement intelligent sur des donnees image.</li>
+                  <li>Affichage clair des resultats en temps reel.</li>
+                </ul>
+                <p class="tag-row"><span>Mobile</span><span>IA</span><span>Computer Vision</span><span>API</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="web data-ai">
+              <div class="project-head">
+                <p class="project-year">2026</p>
+                <h3>Plateforme de vente aux encheres</h3>
+              </div>
+              <p>Application web de vente aux encheres pour la gestion des comptes, produits et offres.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Interface React pour l'interaction cote client.</li>
+                  <li>Back-end Node.js pour la logique applicative et les flux.</li>
+                  <li>Composants Python pour des traitements metier ou analytiques complementaires.</li>
+                </ul>
+                <p class="tag-row"><span>React</span><span>Node.js</span><span>Python</span><span>JavaScript</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="web">
+              <div class="project-head">
+                <p class="project-year">2026</p>
+                <h3>Event Planner</h3>
+              </div>
+              <p>Conception et developpement d'une application SaaS pour l'organisation d'evenements.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Architecture MVC avec authentification securisee et gestion des roles.</li>
+                  <li>Tests automatises et approche qualite logicielle.</li>
+                  <li>Interface moderne avec animations CSS et direction visuelle assumee.</li>
+                </ul>
+                <p class="tag-row"><span>Laravel</span><span>MySQL</span><span>Tailwind CSS</span><span>JavaScript</span><span>PHPUnit</span><span>Python</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="web">
+              <div class="project-head">
+                <p class="project-year">2025</p>
+                <h3>MonResto</h3>
+              </div>
+              <p>Developpement d'une plateforme dediee a la gestion des menus et a l'automatisation des commandes.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Conception de l'architecture generale du projet.</li>
+                  <li>Interface reactive en Blazor.</li>
+                  <li>Persistance des donnees et securisation des acces.</li>
+                </ul>
+                <p class="tag-row"><span>.NET Core</span><span>Blazor</span><span>Entity Framework</span><span>SQL Server</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="mobile">
+              <div class="project-head">
+                <p class="project-year">2026</p>
+                <h3>App_Quiz</h3>
+              </div>
+              <p>Application mobile multiplateforme pour la gestion et la realisation de questionnaires interactifs en temps reel.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Gestion d'etat, validation instantanee des reponses et navigation entre questions.</li>
+                  <li>Chargement et presentation de donnees de maniere fluide.</li>
+                  <li>Interface Material Design moderne et reactive.</li>
+                </ul>
+                <p class="tag-row"><span>Flutter</span><span>Dart</span><span>JSON</span><span>Material Widgets</span><span>Git</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="systems">
+              <div class="project-head">
+                <p class="project-year">2025</p>
+                <h3>Projet de systemes communicants Java</h3>
+              </div>
+              <p>Developpement d'applications reseau en Java utilisant TCP, UDP et Multicast.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Programmation socket et communication client-serveur.</li>
+                  <li>Travail sur plusieurs modeles d'echanges distribues.</li>
+                  <li>Approfondissement des protocoles et des flux reseau.</li>
+                </ul>
+                <p class="tag-row"><span>Java</span><span>Sockets</span><span>TCP/IP</span><span>UDP</span><span>Multicast</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="mobile">
+              <div class="project-head">
+                <p class="project-year">2025</p>
+                <h3>NoteHub - Espace etudiant et programme gym</h3>
+              </div>
+              <p>Application mobile pour la gestion des notes, du planning et du profil utilisateur.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Suivi academique et organisation du planning.</li>
+                  <li>Gestion du profil et calcul de l'IMC.</li>
+                  <li>Programme d'entrainement pense pour un usage quotidien.</li>
+                </ul>
+                <p class="tag-row"><span>Flutter</span><span>Dart</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="systems">
+              <div class="project-head">
+                <p class="project-year">2025</p>
+                <h3>Gestionnaire de taches</h3>
+              </div>
+              <p>Application console Python avec SQLite pour la gestion complete de taches.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Ajout, consultation, mise a jour et suppression de taches.</li>
+                  <li>Architecture modulaire orientee objet.</li>
+                  <li>Persistence locale simple et efficace via SQLite.</li>
+                </ul>
+                <p class="tag-row"><span>Python</span><span>SQLite</span><span>POO</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="systems">
+              <div class="project-head">
+                <p class="project-year">2025</p>
+                <h3>Deploiement d'un environnement Linux leger</h3>
+              </div>
+              <p>Mise en place d'un systeme minimaliste base sur Alpine Linux pour l'hebergement de services essentiels.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Installation sur machine virtuelle et gestion des paquets via apk.</li>
+                  <li>Deploiement d'InfluxDB sous Docker.</li>
+                  <li>Automatisation du demarrage des services et gestion de la persistence.</li>
+                </ul>
+                <p class="tag-row"><span>Alpine Linux</span><span>Docker</span><span>VirtualBox</span><span>InfluxDB</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="web">
+              <div class="project-head">
+                <p class="project-year">2025</p>
+                <h3>Plateforme e-commerce de vente de materiels informatiques</h3>
+              </div>
+              <p>Developpement d'un site e-commerce avec gestion des produits, authentification et base de donnees.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Creation d'une interface intuitive et d'un tri produit utile.</li>
+                  <li>Structuration des principaux flux e-commerce.</li>
+                  <li>Gestion de la base de donnees et de l'authentification.</li>
+                </ul>
+                <p class="tag-row"><span>PHP</span><span>MySQL</span><span>phpMyAdmin</span><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="web">
+              <div class="project-head">
+                <p class="project-year">2024</p>
+                <h3>Portfolio web personnel</h3>
+              </div>
+              <p>Creation d'un site web responsive pour presenter le parcours, les projets et les centres d'interet.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Navigation fluide, animations JavaScript et formulaires interactifs.</li>
+                  <li>Travail sur la lisibilite du contenu et l'organisation des sections.</li>
+                  <li>Presentation personnelle a travers une interface claire et responsive.</li>
+                </ul>
+                <p class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+              </details>
+            </article>
+
+            <article class="project-card" data-categories="iot">
+              <div class="project-head">
+                <p class="project-year">2024</p>
+                <h3>Systeme intelligent de gestion des dechets</h3>
+              </div>
+              <p>Conception d'une poubelle connectee capable de mesurer le niveau de dechets en temps reel.</p>
+              <details class="project-details">
+                <summary>Voir le detail</summary>
+                <ul class="detail-list">
+                  <li>Envoi de notifications via Wi-Fi avec ESP8266.</li>
+                  <li>Utilisation d'un capteur ultrasonique pour la mesure.</li>
+                  <li>Alimentation par energie solaire pour une logique autonome.</li>
+                </ul>
+                <p class="tag-row"><span>ESP8266</span><span>C++</span><span>Blynk</span><span>HC-SR04</span><span>Energie solaire</span></p>
+              </details>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section panel reveal" id="stack" data-observe data-collapsible-section>
+        <div class="section-top">
+          <div>
+            <p class="section-label">Stack</p>
+            <h2>Les technologies et domaines mis en avant par cette version du CV</h2>
+          </div>
+          <button class="section-toggle js-only" type="button" aria-expanded="true" aria-controls="stack-content" data-section-toggle>
+            Reduire
+          </button>
+        </div>
+
+        <div class="section-body" id="stack-content">
+          <div class="stack-grid">
+            <article class="stack-card">
+              <h3>Applications web</h3>
+              <p>Angular, Spring Boot, React, Node.js, Laravel, .NET, Blazor, HTML, CSS, JavaScript</p>
+            </article>
+            <article class="stack-card">
+              <h3>Mobile</h3>
+              <p>Flutter, Dart, interfaces mobiles, logique applicative interactive, experience utilisateur reactive</p>
+            </article>
+            <article class="stack-card">
+              <h3>Data et IA</h3>
+              <p>Business Intelligence, SQL, ETL, modelisation de donnees, Machine Learning, Deep Learning, Computer Vision</p>
+            </article>
+            <article class="stack-card">
+              <h3>Systemes et reseaux</h3>
+              <p>Linux, Alpine, Docker, VirtualBox, TCP/IP, UDP, Multicast, administration de base et hebergement leger</p>
+            </article>
+          </div>
+
+          <article class="workflow-card">
+            <h3>Ce que montre cette nouvelle version du portfolio</h3>
+            <div class="workflow-grid">
+              <div>
+                <p class="spotlight-label">Polyvalence</p>
+                <p>Une progression visible entre web, mobile, data, IA, systemes et logique produit.</p>
+              </div>
+              <div>
+                <p class="spotlight-label">Construction</p>
+                <p>Une capacite a articuler front-end, back-end, base de donnees et parcours utilisateur.</p>
+              </div>
+              <div>
+                <p class="spotlight-label">Apprentissage</p>
+                <p>Une curiosite technique qui se traduit par des projets varies et de plus en plus ambitieux.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section panel reveal" id="parcours" data-observe data-collapsible-section>
+        <div class="section-top">
+          <div>
+            <p class="section-label">Parcours</p>
+            <h2>Le contexte academique et professionnel qui accompagne les projets</h2>
+          </div>
+          <button class="section-toggle js-only" type="button" aria-expanded="true" aria-controls="parcours-content" data-section-toggle>
+            Reduire
+          </button>
+        </div>
+
+        <div class="section-body" id="parcours-content">
+          <div class="parcours-grid">
+            <article class="parcours-card">
+              <p class="timeline-year">Experience</p>
+              <h3>Stagiaire developpement web - MigaChipSolution</h3>
+              <p class="context-copy">Aout 2025</p>
+              <ul class="detail-list">
+                <li>Conception d'une application web avec Angular en front-end et .NET en back-end.</li>
+                <li>Mise en place de la persistance via SQL Server et ADO.NET.</li>
+                <li>Implementation de l'authentification, de la gestion des utilisateurs et d'optimisations de performance.</li>
+                <li>Suivi des reglements et participation au rapprochement des transactions bancaires.</li>
+              </ul>
+            </article>
+
+            <article class="parcours-card">
+              <p class="timeline-year">Formation</p>
+              <h3>Cycle d'ingenieur en genie informatique</h3>
+              <p class="context-copy">2024 - Present - International Institute of Technology, Sfax</p>
+              <ul class="detail-list">
+                <li>Specialite genie logiciel et informatique decisionnelle.</li>
+                <li>Cycle preparatoire MP termine en 2024.</li>
+                <li>Baccalaureat sciences mathematiques obtenu en 2022.</li>
+              </ul>
+            </article>
+
+            <article class="parcours-card">
+              <p class="timeline-year">Certifications et langues</p>
+              <h3>Complement professionnel</h3>
+              <ul class="detail-list">
+                <li>Cisco CCNA1.</li>
+                <li>AWS Academy - Cloud Foundations.</li>
+                <li>Arabe, Francais, Anglais, Allemand.</li>
+              </ul>
+            </article>
+
+            <article class="parcours-card">
+              <p class="timeline-year">Qualites</p>
+              <h3>Etat d'esprit</h3>
+              <ul class="detail-list">
+                <li>Travail en equipe, adaptabilite et curiosite technologique.</li>
+                <li>Perseverance face aux defis techniques.</li>
+                <li>Interet pour des solutions utiles, robustes et a forte valeur ajoutee.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section panel reveal" id="contact" data-observe data-collapsible-section>
+        <div class="section-top">
+          <div>
+            <p class="section-label">Contact</p>
+            <h2>Si un projet t'interesse, je suis disponible pour en discuter</h2>
+          </div>
+          <button class="section-toggle js-only" type="button" aria-expanded="true" aria-controls="contact-content" data-section-toggle>
+            Reduire
+          </button>
+        </div>
+
+        <div class="section-body" id="contact-content">
+          <div class="contact-grid">
+            <article class="contact-card">
+              <h3>Coordonnees</h3>
+              <ul class="contact-list">
+                <li><strong>Email:</strong> <a href="mailto:azizessid60@gmail.com">azizessid60@gmail.com</a></li>
+                <li><strong>Telephone:</strong> <a href="tel:+21625659965">+216 25 65 99 65</a></li>
+                <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/azizessid" target="_blank" rel="noreferrer">www.linkedin.com/in/azizessid</a></li>
+                <li><strong>Localisation:</strong> Sfax, Tunisie</li>
+              </ul>
+            </article>
+
+            <article class="contact-card">
+              <h3>Actions rapides</h3>
+              <div class="action-stack">
+                <a class="button button-primary" href="mailto:azizessid60@gmail.com?subject=Prise%20de%20contact%20portfolio">
+                  Envoyer un email
+                </a>
+                <button class="button button-secondary js-only" id="copy-email" type="button">
+                  Copier l'adresse email
+                </button>
+                <a class="button button-ghost" href="assets/cv_all_project_fr.pdf" target="_blank" rel="noreferrer">
+                  Ouvrir le CV
+                </a>
+              </div>
+              <p class="status-message" id="copy-status" aria-live="polite"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

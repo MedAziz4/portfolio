@@ -1,0 +1,109 @@
+\documentclass[9pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[a4paper,margin=0.45in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{titlesec}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.2em, itemsep=0.15em, topsep=0.15em}
+
+\definecolor{accent}{HTML}{0F4C5C}
+\definecolor{textgray}{HTML}{444444}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{0.45em}{0.2em}
+
+\newcommand{\cvsection}[1]{\section*{#1}}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\project}[4]{%
+  \textbf{#1}\hfill #2\\
+  #3\\
+  \textit{Technologies : #4}\par\vspace{0.45em}
+}
+
+\begin{document}
+\color{textgray}
+
+\begin{center}
+  {\LARGE \textbf{Mohamed Aziz ESSID}}\\[0.25em]
+  \textbf{Élève ingénieur en génie informatique}\\[0.25em]
+  Sfax, Tunisie \textbar{} +216 25 65 99 65 \textbar{} \href{mailto:azizessid60@gmail.com}{azizessid60@gmail.com}\\
+  \href{https://www.linkedin.com/in/azizessid}{linkedin.com/in/azizessid}
+\end{center}
+
+\vspace{0.35em}
+
+\cvsection{Profil}
+Élève ingénieur en deuxième année, spécialité génie logiciel et informatique décisionnelle. Intéressé par le développement full stack, le mobile et la data, avec une forte capacité d'adaptation et une envie de construire des solutions utiles et bien structurées.
+
+\cvsection{Expérience}
+\entry{Stagiaire Développement Web -- MigaChipSolution}{Août 2025}
+\begin{itemize}
+  \item Développement d'une application web avec Angular en front-end et .NET en back-end.
+  \item Mise en place de la persistance via SQL Server et ADO.NET.
+  \item Implémentation de l'authentification, gestion des utilisateurs et optimisation des performances.
+  \item Participation au suivi des règlements et au rapprochement des transactions bancaires.
+\end{itemize}
+
+\cvsection{Formation}
+\entry{Cycle d'ingénieur en génie informatique}{2024 -- Présent}
+International Institute of Technology, Sfax
+
+\vspace{0.2em}
+\entry{Cycle préparatoire MP}{2024}
+International Institute of Technology, Sfax
+
+\vspace{0.2em}
+\entry{Baccalauréat sciences mathématiques}{2022}
+Lycée Bir Ali 2, Sfax
+
+\cvsection{Projets sélectionnés}
+\project
+  {Projet PFA -- Application web full stack Spring Boot / Angular}
+  {2026}
+  {Conception et développement d'une application web client--serveur avec front-end Angular, back-end Spring Boot, API REST, gestion de la logique métier et persistance des données.}
+  {Spring Boot, Angular, Java, REST API, MySQL, Git}
+
+\project
+  {Projet BI -- Analyse décisionnelle et tableaux de bord}
+  {2026}
+  {Réalisation d'un projet de Business Intelligence pour transformer des données brutes en indicateurs exploitables et tableaux de bord d'aide à la décision.}
+  {SQL, ETL, modélisation de données, visualisation BI}
+
+\project
+  {VisionAI -- Application mobile intelligente}
+  {2026}
+  {Développement d'une application mobile intégrant des fonctionnalités d'analyse d'images et d'assistance en temps réel à travers une interface simple et réactive.}
+  {Mobile, IA, Computer Vision, API}
+
+\project
+  {Plateforme de vente aux enchères}
+  {2026}
+  {Conception d'une application web de vente aux enchères avec gestion des utilisateurs, des produits et des offres via une architecture moderne multi-technologies.}
+  {React, Node.js, Python, JavaScript}
+
+\textbf{Autres projets notables}\par
+\begin{itemize}
+  \item \textbf{Event Planner} -- plateforme SaaS de gestion événementielle avec authentification, rôles, tests automatisés et interface moderne. \textit{Laravel, MySQL, Tailwind CSS, JavaScript}
+  \item \textbf{App\_Quiz} -- application mobile multiplateforme de quiz interactif avec gestion des scores et validation instantanée. \textit{Flutter, Dart, JSON}
+  \item \textbf{MonResto} -- application full stack de gestion de restauration avec interface Blazor et persistance sécurisée. \textit{.NET Core, Blazor, SQL Server}
+\end{itemize}
+
+\cvsection{Compétences}
+\textbf{Langages :} Java, Python, PHP, JavaScript, C, C++, C\#, Dart \textbar{}
+\textbf{Frameworks :} Angular, Spring Boot, React, Node.js, Laravel, .NET, Blazor, Flutter \textbar{}
+\textbf{Bases de données :} MySQL, SQL Server \textbar{}
+\textbf{Autres :} Git, REST API, Linux, TCP/IP, VirtualBox
+
+\cvsection{Certifications et langues}
+\textbf{Certifications :} Cisco CCNA1, AWS Academy -- Cloud Foundations \textbar{}
+\textbf{Langues :} Arabe, Français, Anglais, Allemand
+
+\end{document}

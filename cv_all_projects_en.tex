@@ -1,0 +1,193 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[a4paper,margin=0.7in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.25em}
+\setlist[itemize]{leftmargin=1.3em, itemsep=0.2em, topsep=0.2em}
+
+\definecolor{accent}{HTML}{0F4C5C}
+\definecolor{textgray}{HTML}{333333}
+
+\titleformat{\section}{\Large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{0.75em}{0.3em}
+
+\newcommand{\entry}[3]{%
+  \textbf{#1}\hfill #2\\
+  #3\par
+}
+
+\newcommand{\projectentry}[5]{%
+  \textbf{#1}\hfill #2\\
+  #3
+  \begin{itemize}
+    \item #4
+  \end{itemize}
+  \textit{Technologies: #5}\par\vspace{0.45em}
+}
+
+\begin{document}
+\color{textgray}
+
+\begin{center}
+  {\LARGE \textbf{Mohamed Aziz ESSID}}\\[0.3em]
+  \textbf{Computer Engineering Student}\\[0.3em]
+  Sfax, Tunisia \textbar{} +216 25 65 99 65 \textbar{} \href{mailto:azizessid60@gmail.com}{azizessid60@gmail.com}\\
+  \href{https://www.linkedin.com/in/azizessid}{linkedin.com/in/azizessid}
+\end{center}
+
+\section*{Profile}
+Second-year computer engineering student specializing in software engineering and business intelligence. Curious, adaptable, and motivated, I am particularly interested in full stack development, mobile applications, data analysis, and the design of useful, robust, and high-value software solutions.
+
+\section*{Education}
+\entry{Engineering Degree in Computer Engineering}{2024 -- Present}{International Institute of Technology, Sfax}
+
+\vspace{0.3em}
+\entry{Preparatory Cycle MP}{2024}{International Institute of Technology, Sfax}
+
+\vspace{0.3em}
+\entry{Mathematics Baccalaureate}{2022}{Bir Ali 2 High School, Sfax}
+
+\section*{Experience}
+\entry{Web Development Intern -- MigaChipSolution}{August 2025}{}
+\begin{itemize}
+  \item Designed a web application with Angular on the front end and .NET on the back end.
+  \item Implemented data persistence using SQL Server and ADO.NET.
+  \item Worked on authentication, user management, and performance optimization.
+  \item Contributed to payment workflow tracking and bank transaction reconciliation.
+\end{itemize}
+
+\section*{Academic and Personal Projects}
+
+\textbf{Full Stack, Data, and AI Projects}
+
+\projectentry
+  {Capstone Project -- Full Stack Web Application}
+  {2026}
+  {Designed and developed a client--server web application.}
+  {Built a dynamic Angular front end, a Spring Boot back end with REST APIs, and implemented business logic and database persistence.}
+  {Spring Boot, Angular, Java, REST API, MySQL, Git}
+
+\projectentry
+  {Business Intelligence Project -- Dashboards and Decision Support}
+  {2026}
+  {Designed a decision-support solution for data exploitation and reporting.}
+  {Prepared, transformed, and structured data, then created key indicators and interactive dashboards for performance monitoring.}
+  {SQL, ETL, dimensional modeling, BI visualization}
+
+\projectentry
+  {VisionAI -- Intelligent Mobile Application}
+  {2026}
+  {Developed a mobile application integrating artificial intelligence features for image analysis.}
+  {Designed the mobile interface, integrated intelligent processing, and displayed real-time results in a clear and usable way.}
+  {Mobile, AI, Computer Vision, API}
+
+\projectentry
+  {Auction Marketplace Platform}
+  {2026}
+  {Built a web application for online auctions with account, product, and bidding management.}
+  {Developed a React interface, a Node.js back end, and Python components for complementary business or analytical processing.}
+  {React, Node.js, Python, JavaScript}
+
+\projectentry
+  {Event Planner -- SaaS Event Management Platform}
+  {2026}
+  {Designed and developed a SaaS application for event organization.}
+  {Implemented an MVC architecture with secure authentication, role management, automated testing, and a modern user interface with CSS animations.}
+  {Laravel, MySQL, Tailwind CSS, JavaScript, PHPUnit, Python}
+
+\projectentry
+  {MonResto -- Full Stack Restaurant Management Application}
+  {2025}
+  {Developed a platform dedicated to menu management and order automation.}
+  {Designed the overall architecture, built a responsive Blazor interface, handled data persistence, and secured application access.}
+  {.NET Core, Blazor, Entity Framework, SQL Server}
+
+\textbf{Additional Projects}
+
+\projectentry
+  {App\_Quiz -- Interactive Quiz Mobile Application}
+  {2026}
+  {Cross-platform mobile application for managing and delivering interactive quizzes in real time.}
+  {Implemented state management, instant answer validation, question navigation, and a modern Material Design interface.}
+  {Flutter, Dart, JSON, Material Widgets, Git}
+
+\projectentry
+  {Java Communicating Systems Project}
+  {2025}
+  {Developed network applications in Java using TCP, UDP, and Multicast communication.}
+  {Worked with socket programming, client--server communication, and multiple distributed communication models.}
+  {Java, Sockets, TCP/IP, UDP, Multicast}
+
+\projectentry
+  {NoteHub -- Student Space and Gym Program}
+  {2025}
+  {Mobile application for managing grades, schedule, and user profile.}
+  {Included academic tracking, BMI calculation, profile management, and a personalized training program for daily use.}
+  {Flutter, Dart}
+
+\projectentry
+  {Task Manager}
+  {2025}
+  {Python console application with SQLite for complete task management.}
+  {Supported task creation, listing, update, and deletion through a modular object-oriented architecture.}
+  {Python, SQLite, OOP}
+
+\projectentry
+  {Lightweight Linux Environment Deployment}
+  {2025}
+  {Set up a minimal system based on Alpine Linux for hosting essential services.}
+  {Installed the system on a virtual machine, managed packages with apk, deployed InfluxDB with Docker, and automated service startup.}
+  {Alpine Linux, Docker, VirtualBox, InfluxDB}
+
+\projectentry
+  {E-commerce Platform for Computer Equipment Sales}
+  {2025}
+  {Developed an e-commerce website with product management, authentication, and database integration.}
+  {Created an intuitive interface, implemented product sorting, and structured the main e-commerce workflows.}
+  {PHP, MySQL, phpMyAdmin, HTML, CSS, JavaScript}
+
+\projectentry
+  {Personal Web Portfolio}
+  {2024}
+  {Created a responsive personal website to present academic background, projects, and interests.}
+  {Implemented smooth navigation, JavaScript animations, quiz-based forms, and a clear content structure.}
+  {HTML, CSS, JavaScript}
+
+\projectentry
+  {Smart Waste Management System}
+  {2024}
+  {Designed a connected smart bin capable of measuring waste level in real time.}
+  {Sent Wi-Fi notifications through ESP8266, used an ultrasonic sensor, and relied on solar energy for autonomous power.}
+  {ESP8266, C++, Blynk, HC-SR04, Solar Energy}
+
+\section*{Skills}
+\textbf{Programming Languages:} Java, Python, PHP, JavaScript, C, C++, C\#, Dart
+
+\textbf{Frameworks and Tools:} Angular, Spring Boot, React, Node.js, Laravel, .NET, Blazor, Flutter, Git
+
+\textbf{Web and Databases:} HTML, CSS, MySQL, SQL Server, phpMyAdmin, REST API, data design and management
+
+\textbf{Systems and Networking:} Windows, Linux (Alpine, CentOS, Ubuntu), LAN, TCP/IP, VirtualBox
+
+\textbf{Data and AI:} Business Intelligence, data modeling, ETL, Machine Learning, Deep Learning
+
+\section*{Certifications and Languages}
+\textbf{Certifications:} Cisco CCNA1, AWS Academy -- Cloud Foundations
+
+\textbf{Languages:} Arabic, French, English, German
+
+\section*{Personal Strengths and Interests}
+\textbf{Strengths:} Teamwork, adaptability, technical curiosity, perseverance in solving technical challenges
+
+\textbf{Interests:} Fitness, shopping, reading
+
+\end{document}
